@@ -43,6 +43,7 @@ export async function searchItems(req, res) {
     }
 
     // Main CTE query
+    // sample
     let sqlQuery = `
       WITH inventory_items AS (
         SELECT 
